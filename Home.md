@@ -2,8 +2,8 @@ Welcome to the Rotating Projection Map wiki!
 
 ## How To Use Git and Github.#
 
-[Learn Github in 20 minutes Video](https://www.youtube.com/watch?v=Y9XZQO1n_7c)
-[Long but thorough atlassian tutorial on git](https://www.atlassian.com/git/tutorials/install-git/windows)
+* [Learn Github in 20 minutes Video](https://www.youtube.com/watch?v=Y9XZQO1n_7c)
+* [Long but thorough atlassian tutorial on git](https://www.atlassian.com/git/tutorials/install-git/windows)
 
 ### Git Resources#
 [Git For Windows](https://git-for-windows.github.io/)
